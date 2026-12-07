@@ -15,16 +15,27 @@
 
 
 
-def login():
-    username = input("Enter your username: ")
-    password = input("Enter your password: ")
+# def login():
+#     username = input("Enter your username: ")
+#     password = input("Enter your password: ")
 
-    if username == "admin" and password == "password":
-        print("Login successful!")
-        break
+#     if username == "admin" and password == "password":
+#         print("Login successful!")
+#         break
+#     else:
+#         print("Invalid username or password.")
+#         print("Please try again.")
+#         print(login())  # Recursive call to login() for retry
+#         return login()  # Initial call to login()
+# print(login())  # Initial call to login()
+
+
+
+
+def max_digit(n):
+    if n < 10:
+        return n
     else:
-        print("Invalid username or password.")
-        print("Please try again.")
-        print(login())  # Recursive call to login() for retry
-        return login()  # Initial call to login()
-print(login())  # Initial call to login()
+        last_digit = n % 10
+        max_of_rest = max_digit(n // 10)
+        return max(last_digit, max_of_rest)
