@@ -1,6 +1,6 @@
 #1  Create a set from the given numbers and print it. Duplicate values should appear only once. Input: 4 2 4 7 Output: {2, 4, 7} (any order)
-numbers = set(map(int, input().split()))
-print(numbers)
+# numbers = set(map(int, input().split()))
+# print(numbers)
 
 # #2 Given a set and a value, print True if the value is in the set; otherwise print False. Input:
 # num = {1,3,5,7}
